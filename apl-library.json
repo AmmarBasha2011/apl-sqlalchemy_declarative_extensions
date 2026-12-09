@@ -1,20 +1,20 @@
 {
-  "name": "sqlalchemy_declarative_extensions",
-  "package": "sqlalchemy-declarative-extensions",
-  "version": "1.0.0",
-  "title": "مكتبة sqlalchemy_declarative_extensions — مكتبة sqlalchemy_declarative_extensions للغة APL للغة APL",
-  "description": "مكتبة sqlalchemy_declarative_extensions للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_declarative_extensions.",
-  "entry": "sqlalchemy_declarative_extensions_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqlalchemy-declarative-extensions"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqlalchemy_declarative_extensions"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_declarative_extensions"
+ "name": "sqlalchemy_declarative_extensions",
+ "package": "sqlalchemy-declarative-extensions",
+ "version": "1.0.0",
+ "title": "مكتبة sqlalchemy_declarative_extensions للغة APL",
+ "description": "مكتبة sqlalchemy_declarative_extensions للغة APL. كلمات عربية للغة APL تلف حزمة sqlalchemy_declarative_extensions.",
+ "entry": "sqlalchemy_declarative_extensions_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqlalchemy-declarative-extensions"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqlalchemy_declarative_extensions"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqlalchemy_declarative_extensions"
 }
